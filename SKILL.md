@@ -120,3 +120,7 @@ Pre-generation ensures instant response for crawlers.
 - [ ] `.png` extension in URL
 - [ ] Zero-width space in `og:title`
 - [ ] Test: https://cards-dev.twitter.com/validator
+
+---
+
+*Built for [BondTerminal](https://bondterminal.com). See it in action: [example X post](https://x.com/0juano/status/2016559903578407358).*
